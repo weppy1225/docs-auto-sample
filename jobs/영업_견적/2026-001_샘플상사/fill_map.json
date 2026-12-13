@@ -1,0 +1,1773 @@
+{
+ "files": {
+  "견적서.xlsx": "2026-001_샘플상사_견적서.xlsx"
+ },
+ "row_shifts": {
+  "견적서.xlsx": {
+   "주견적": [
+    [
+     12,
+     1
+    ]
+   ],
+   "별첨2. 투입인원 공수 상세": [
+    [
+     4,
+     9
+    ]
+   ],
+   "별첨3. 메뉴현황": [
+    [
+     3,
+     48
+    ]
+   ]
+  }
+ },
+ "placements": [
+  {
+   "file": "견적서.xlsx",
+   "sheet": "표지",
+   "cell": "도형:Rectangle 8",
+   "item": "고객사",
+   "value": "샘플상사",
+   "whole": false
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "표지",
+   "cell": "도형:Rectangle 8",
+   "item": "사업명",
+   "value": "WMS 구축",
+   "whole": false
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "표지",
+   "cell": "도형:Text Box 11",
+   "item": "견적일:YYYY년 M월 D일",
+   "value": "2026년 12월 13일",
+   "whole": false
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "주견적",
+   "cell": "B12",
+   "item": "라이선스.품명",
+   "value": "WMS 라이선스",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "주견적",
+   "cell": "C12",
+   "item": "라이선스.수량",
+   "value": "1",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "주견적",
+   "cell": "D12",
+   "item": "라이선스.단위",
+   "value": "식",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "주견적",
+   "cell": "E12",
+   "item": "라이선스.단가",
+   "value": "50000000",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "주견적",
+   "cell": "B13",
+   "item": "라이선스.품명",
+   "value": "사업장 & 물류센터",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "주견적",
+   "cell": "C13",
+   "item": "라이선스.수량",
+   "value": "1",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "주견적",
+   "cell": "D13",
+   "item": "라이선스.단위",
+   "value": "식",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "주견적",
+   "cell": "E13",
+   "item": "라이선스.단가",
+   "value": "10000000",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "주견적",
+   "cell": "G13",
+   "item": "라이선스.비고",
+   "value": "사업장1곳, 물류센터1곳",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "주견적",
+   "cell": "F1",
+   "item": "견적일",
+   "value": "2026-12-13",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "주견적",
+   "cell": "A4",
+   "item": "수신자",
+   "value": "이구매",
+   "whole": false
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "주견적",
+   "cell": "E4",
+   "item": "회사명",
+   "value": "(주)샘플컴퍼니",
+   "whole": false
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "주견적",
+   "cell": "A5",
+   "item": "사업명",
+   "value": "WMS 구축",
+   "whole": false
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "주견적",
+   "cell": "E5",
+   "item": "본사주소",
+   "value": "서울특별시 ○○구 샘플로 1",
+   "whole": false
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "주견적",
+   "cell": "E5",
+   "item": "본사상세주소",
+   "value": "샘플타워 1층",
+   "whole": false
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "주견적",
+   "cell": "E6",
+   "item": "대표이사:간격5",
+   "value": "홍     길     동",
+   "whole": false
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "주견적",
+   "cell": "E7",
+   "item": "대표전화",
+   "value": "(02)000-0000",
+   "whole": false
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "주견적",
+   "cell": "E7",
+   "item": "대표팩스",
+   "value": "(02)000-0001",
+   "whole": false
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "주견적",
+   "cell": "C15",
+   "item": "PM투입일수",
+   "value": "30",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "주견적",
+   "cell": "C16",
+   "item": "개발자투입일수",
+   "value": "330",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "주견적",
+   "cell": "C18",
+   "item": "IF개발자투입일수",
+   "value": "60",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "주견적",
+   "cell": "B21",
+   "item": "고객사",
+   "value": "샘플상사",
+   "whole": false
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "주견적",
+   "cell": "B21",
+   "item": "사업명",
+   "value": "WMS 구축",
+   "whole": false
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "주견적",
+   "cell": "B22",
+   "item": "계약인원",
+   "value": "IT PM 1명, 응용SW개발자 5명(중급3, 초급2)",
+   "whole": false
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "주견적",
+   "cell": "B23",
+   "item": "계약기간",
+   "value": "분석/설계/개발/사용자교육:6개월 + 안정화:1개월(Go-Live이후+1M)",
+   "whole": false
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "주견적",
+   "cell": "B25",
+   "item": "고객사",
+   "value": "샘플상사",
+   "whole": false
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "주견적",
+   "cell": "B27",
+   "item": "개발항목",
+   "value": "총49항목,WEB(37),PDA(12)",
+   "whole": false
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "주견적",
+   "cell": "E34",
+   "item": "할인율",
+   "value": "0",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "주견적",
+   "cell": "G34",
+   "item": "할인금액",
+   "value": "0",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "주견적",
+   "cell": "A39",
+   "item": "견적유효기간",
+   "value": "2주",
+   "whole": false
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "주견적",
+   "cell": "A41",
+   "item": "영업담당자",
+   "value": "김영업 상무(010-0000-0000)",
+   "whole": false
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨1. 비용 상세",
+   "cell": "D6",
+   "item": "PM인원",
+   "value": "1",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨1. 비용 상세",
+   "cell": "F6",
+   "item": "PM투입일수",
+   "value": "30",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨1. 비용 상세",
+   "cell": "D7",
+   "item": "개발자인원",
+   "value": "5",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨1. 비용 상세",
+   "cell": "F7",
+   "item": "개발자총투입일수",
+   "value": "390",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨1. 비용 상세",
+   "cell": "J26",
+   "item": "노임할인율",
+   "value": "0.2",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨2. 투입인원 공수 상세",
+   "cell": "A4",
+   "item": "공수.시스템",
+   "value": "WMS",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨2. 투입인원 공수 상세",
+   "cell": "B4",
+   "item": "공수.부문",
+   "value": "프로젝트 관리",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨2. 투입인원 공수 상세",
+   "cell": "D4",
+   "item": "공수.투입인원",
+   "value": "1",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨2. 투입인원 공수 상세",
+   "cell": "F4",
+   "item": "공수.투입일수",
+   "value": "15",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨2. 투입인원 공수 상세",
+   "cell": "G4",
+   "item": "공수.비고",
+   "value": "IT PM 1명 (전 기간 관리)",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨2. 투입인원 공수 상세",
+   "cell": "B5",
+   "item": "공수.부문",
+   "value": "분석",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨2. 투입인원 공수 상세",
+   "cell": "D5",
+   "item": "공수.투입인원",
+   "value": "1",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨2. 투입인원 공수 상세",
+   "cell": "F5",
+   "item": "공수.투입일수",
+   "value": "10",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨2. 투입인원 공수 상세",
+   "cell": "G5",
+   "item": "공수.비고",
+   "value": "IT PM 1명",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨2. 투입인원 공수 상세",
+   "cell": "B6",
+   "item": "공수.부문",
+   "value": "설계",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨2. 투입인원 공수 상세",
+   "cell": "D6",
+   "item": "공수.투입인원",
+   "value": "1",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨2. 투입인원 공수 상세",
+   "cell": "F6",
+   "item": "공수.투입일수",
+   "value": "5",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨2. 투입인원 공수 상세",
+   "cell": "G6",
+   "item": "공수.비고",
+   "value": "IT PM 1명",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨2. 투입인원 공수 상세",
+   "cell": "B7",
+   "item": "공수.부문",
+   "value": "분석",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨2. 투입인원 공수 상세",
+   "cell": "D7",
+   "item": "공수.투입인원",
+   "value": "1",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨2. 투입인원 공수 상세",
+   "cell": "F7",
+   "item": "공수.투입일수",
+   "value": "10",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨2. 투입인원 공수 상세",
+   "cell": "G7",
+   "item": "공수.비고",
+   "value": "응용SW개발자 1명",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨2. 투입인원 공수 상세",
+   "cell": "B8",
+   "item": "공수.부문",
+   "value": "설계",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨2. 투입인원 공수 상세",
+   "cell": "D8",
+   "item": "공수.투입인원",
+   "value": "2",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨2. 투입인원 공수 상세",
+   "cell": "F8",
+   "item": "공수.투입일수",
+   "value": "20",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨2. 투입인원 공수 상세",
+   "cell": "G8",
+   "item": "공수.비고",
+   "value": "응용SW개발자 2명",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨2. 투입인원 공수 상세",
+   "cell": "B9",
+   "item": "공수.부문",
+   "value": "개발\n(WMS)",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨2. 투입인원 공수 상세",
+   "cell": "D9",
+   "item": "공수.투입인원",
+   "value": "5",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨2. 투입인원 공수 상세",
+   "cell": "F9",
+   "item": "공수.투입일수",
+   "value": "32",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨2. 투입인원 공수 상세",
+   "cell": "G9",
+   "item": "공수.비고",
+   "value": "응용SW개발자 5명",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨2. 투입인원 공수 상세",
+   "cell": "B10",
+   "item": "공수.부문",
+   "value": "개발(인터페이스)\nERP <-> WMS",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨2. 투입인원 공수 상세",
+   "cell": "D10",
+   "item": "공수.투입인원",
+   "value": "2",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨2. 투입인원 공수 상세",
+   "cell": "F10",
+   "item": "공수.투입일수",
+   "value": "30",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨2. 투입인원 공수 상세",
+   "cell": "G10",
+   "item": "공수.비고",
+   "value": "응용SW개발자 2명",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨2. 투입인원 공수 상세",
+   "cell": "B11",
+   "item": "공수.부문",
+   "value": "사용자교육\n단위 테스트",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨2. 투입인원 공수 상세",
+   "cell": "D11",
+   "item": "공수.투입인원",
+   "value": "2",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨2. 투입인원 공수 상세",
+   "cell": "F11",
+   "item": "공수.투입일수",
+   "value": "20",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨2. 투입인원 공수 상세",
+   "cell": "G11",
+   "item": "공수.비고",
+   "value": "응용SW개발자 2명",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨2. 투입인원 공수 상세",
+   "cell": "B12",
+   "item": "공수.부문",
+   "value": "통합/인수테스트\n오픈준비",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨2. 투입인원 공수 상세",
+   "cell": "D12",
+   "item": "공수.투입인원",
+   "value": "2",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨2. 투입인원 공수 상세",
+   "cell": "F12",
+   "item": "공수.투입일수",
+   "value": "20",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨2. 투입인원 공수 상세",
+   "cell": "G12",
+   "item": "공수.비고",
+   "value": "응용SW개발자 2명",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨2. 투입인원 공수 상세",
+   "cell": "B13",
+   "item": "공수.부문",
+   "value": "운영지원",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨2. 투입인원 공수 상세",
+   "cell": "D13",
+   "item": "공수.투입인원",
+   "value": "2",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨2. 투입인원 공수 상세",
+   "cell": "F13",
+   "item": "공수.투입일수",
+   "value": "20",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨2. 투입인원 공수 상세",
+   "cell": "G13",
+   "item": "공수.비고",
+   "value": "응용SW개발자 2명",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "A3",
+   "item": "메뉴.시스템",
+   "value": "WMS",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "B3",
+   "item": "메뉴.플랫폼",
+   "value": "WEB",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "C3",
+   "item": "메뉴.대분류",
+   "value": "입고",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "D3",
+   "item": "메뉴.메뉴",
+   "value": "입고예정",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "E3",
+   "item": "메뉴.설명",
+   "value": "입고예정정보(I/F) 확인 및 도착예정정보를 등록하는 프로그램",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "F3",
+   "item": "메뉴.IF",
+   "value": "O",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "G3",
+   "item": "메뉴.비고",
+   "value": "ERP=>WMS",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "D4",
+   "item": "메뉴.메뉴",
+   "value": "입고처리",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "E4",
+   "item": "메뉴.설명",
+   "value": "WMS 입고를 처리하는 프로그램",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "F4",
+   "item": "메뉴.IF",
+   "value": "O",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "G4",
+   "item": "메뉴.비고",
+   "value": "WMS=>ERP",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "D5",
+   "item": "메뉴.메뉴",
+   "value": "검사내역",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "E5",
+   "item": "메뉴.설명",
+   "value": "수입검사/공정검사 검사 내역 조회 및 임의적 합불처리 프로그램",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "F5",
+   "item": "메뉴.IF",
+   "value": "O",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "G5",
+   "item": "메뉴.비고",
+   "value": "ERP=>WMS",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "D6",
+   "item": "메뉴.메뉴",
+   "value": "반품처리",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "E6",
+   "item": "메뉴.설명",
+   "value": "반품지시 정보  ERP  I/F , 현황조회 및 WMS 반품 처리하는 프로그램",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "F6",
+   "item": "메뉴.IF",
+   "value": "O",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "G6",
+   "item": "메뉴.비고",
+   "value": "ERP<=>WMS",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "C7",
+   "item": "메뉴.대분류",
+   "value": "재고관리",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "D7",
+   "item": "메뉴.메뉴",
+   "value": "재고이동요청",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "E7",
+   "item": "메뉴.설명",
+   "value": "품목을 창고간 재고 이동 처리하는 화면",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "D8",
+   "item": "메뉴.메뉴",
+   "value": "재고조정",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "E8",
+   "item": "메뉴.설명",
+   "value": "품목을 재고조정 처리하는 화면",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "D9",
+   "item": "메뉴.메뉴",
+   "value": "품목전환",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "E9",
+   "item": "메뉴.설명",
+   "value": "품목을 다른품목으로 전환 처리하는 화면",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "D10",
+   "item": "메뉴.메뉴",
+   "value": "예외출고",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "E10",
+   "item": "메뉴.설명",
+   "value": "품목을 예외적 출고 처리하는 화면(폐기/구매반품/개발)",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "D11",
+   "item": "메뉴.메뉴",
+   "value": "파렛트분할",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "E11",
+   "item": "메뉴.설명",
+   "value": "파펫트 분할 하는 프로그램",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "D12",
+   "item": "메뉴.메뉴",
+   "value": "파렛트병합",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "E12",
+   "item": "메뉴.설명",
+   "value": "파펫트 병합 하는 프로그램",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "D13",
+   "item": "메뉴.메뉴",
+   "value": "저장탱크",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "E13",
+   "item": "메뉴.설명",
+   "value": "저장탱크 재고현황을 일자별 등록/조회하는 프로그램",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "G13",
+   "item": "메뉴.비고",
+   "value": "일자별 엑셀등록",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "C14",
+   "item": "메뉴.대분류",
+   "value": "재고조회",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "D14",
+   "item": "메뉴.메뉴",
+   "value": "재고조회(품목별)",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "E14",
+   "item": "메뉴.설명",
+   "value": "사업장 재고를 품목별로 조회하는 프로그램",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "F14",
+   "item": "메뉴.IF",
+   "value": "O",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "G14",
+   "item": "메뉴.비고",
+   "value": "WMS=>ERP",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "D15",
+   "item": "메뉴.메뉴",
+   "value": "재고조회(창고별)",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "E15",
+   "item": "메뉴.설명",
+   "value": "사업장 재고를 창고별로 조회하는 프로그램",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "D16",
+   "item": "메뉴.메뉴",
+   "value": "재고조회(기간별)",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "E16",
+   "item": "메뉴.설명",
+   "value": "사업장 재고를 기간별로 조회하는 화면(이월/입고/출고/재고)",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "D17",
+   "item": "메뉴.메뉴",
+   "value": "수불조회",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "E17",
+   "item": "메뉴.설명",
+   "value": "품목의 수/불 처리 내역을 조회할 수 있는 화면",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "D18",
+   "item": "메뉴.메뉴",
+   "value": "재고마감",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "E18",
+   "item": "메뉴.설명",
+   "value": "현재고를 월 단위로 마감 처리/조회하는 화면",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "D19",
+   "item": "메뉴.메뉴",
+   "value": "SKU이력조회",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "E19",
+   "item": "메뉴.설명",
+   "value": "모든 SKU 생성정보(제조일자/입고일자, 출고일자, 수량 등)를 조회",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "C20",
+   "item": "메뉴.대분류",
+   "value": "재고실사",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "D20",
+   "item": "메뉴.메뉴",
+   "value": "재고실사일정등록",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "E20",
+   "item": "메뉴.설명",
+   "value": "재고실사일정을 등록, 수정, 조회하는 있는 화면",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "D21",
+   "item": "메뉴.메뉴",
+   "value": "실사재고등록",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "E21",
+   "item": "메뉴.설명",
+   "value": "실사 재고를 등록, 수정하는 등록하는 화면",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "D22",
+   "item": "메뉴.메뉴",
+   "value": "재고실사비교",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "E22",
+   "item": "메뉴.설명",
+   "value": "재고 고정재고(기준재고)와 실사재고의 차이를 비교 분석하는 화면",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "C23",
+   "item": "메뉴.대분류",
+   "value": "생산관리",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "D23",
+   "item": "메뉴.메뉴",
+   "value": "제품입고",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "E23",
+   "item": "메뉴.설명",
+   "value": "제품을 제품 창고로 입고 처리하는 프로그램",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "F23",
+   "item": "메뉴.IF",
+   "value": "O",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "G23",
+   "item": "메뉴.비고",
+   "value": "ERP=>WMS",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "D24",
+   "item": "메뉴.메뉴",
+   "value": "자재불출",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "E24",
+   "item": "메뉴.설명",
+   "value": "생산팀에서 자재불출 요청/처리하는 프로그램",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "D25",
+   "item": "메뉴.메뉴",
+   "value": "생산실적현황",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "E25",
+   "item": "메뉴.설명",
+   "value": "일일 생산실적 현황 조회 프로그램",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "C26",
+   "item": "메뉴.대분류",
+   "value": "출고",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "D26",
+   "item": "메뉴.메뉴",
+   "value": "출고예정",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "E26",
+   "item": "메뉴.설명",
+   "value": "출고예정보 ERP I/F, 조회 및 출하준비 할 수 있는 프로그램",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "F26",
+   "item": "메뉴.IF",
+   "value": "O",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "G26",
+   "item": "메뉴.비고",
+   "value": "ERP=>WMS",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "D27",
+   "item": "메뉴.메뉴",
+   "value": "피킹지시",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "E27",
+   "item": "메뉴.설명",
+   "value": "출고요청 건을 피킹지시 하는 프로그램",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "D28",
+   "item": "메뉴.메뉴",
+   "value": "피킹처리",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "E28",
+   "item": "메뉴.설명",
+   "value": "피킹지시 건을 피킹처리하는 프로그램",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "D29",
+   "item": "메뉴.메뉴",
+   "value": "출고처리",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "E29",
+   "item": "메뉴.설명",
+   "value": "출고예정인 품목을 출고확정 처리하는 프로그램 (판매)",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "G29",
+   "item": "메뉴.비고",
+   "value": "WMS=>ERP",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "D30",
+   "item": "메뉴.메뉴",
+   "value": "출고마감",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "E30",
+   "item": "메뉴.설명",
+   "value": "출고처리 현황을 마감처리(ERP 인터페이스) 한다.",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "F30",
+   "item": "메뉴.IF",
+   "value": "O",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "G30",
+   "item": "메뉴.비고",
+   "value": "ERP=>WMS",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "D31",
+   "item": "메뉴.메뉴",
+   "value": "자사출고처리",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "E31",
+   "item": "메뉴.설명",
+   "value": "자사출고건을 등록/처리하는 프로그램",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "G31",
+   "item": "메뉴.비고",
+   "value": "WMS=>ERP",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "C32",
+   "item": "메뉴.대분류",
+   "value": "기준정보",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "D32",
+   "item": "메뉴.메뉴",
+   "value": "사업장",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "E32",
+   "item": "메뉴.설명",
+   "value": "사업장 정보를 관리",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "D33",
+   "item": "메뉴.메뉴",
+   "value": "부서",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "E33",
+   "item": "메뉴.설명",
+   "value": "부서 정보를 관리",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "D34",
+   "item": "메뉴.메뉴",
+   "value": "사용자",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "E34",
+   "item": "메뉴.설명",
+   "value": "사용사 정보(로그인, 권한)를 관리",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "F34",
+   "item": "메뉴.IF",
+   "value": "O",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "G34",
+   "item": "메뉴.비고",
+   "value": "ERP=>WMS",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "D35",
+   "item": "메뉴.메뉴",
+   "value": "거래처",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "E35",
+   "item": "메뉴.설명",
+   "value": "거래처 정보(매입업체/매출업체)를 관리",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "F35",
+   "item": "메뉴.IF",
+   "value": "O",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "G35",
+   "item": "메뉴.비고",
+   "value": "ERP=>WMS",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "D36",
+   "item": "메뉴.메뉴",
+   "value": "창고",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "E36",
+   "item": "메뉴.설명",
+   "value": "창고 정보를 관리",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "D37",
+   "item": "메뉴.메뉴",
+   "value": "위치",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "E37",
+   "item": "메뉴.설명",
+   "value": "창고내의 위치를 관리",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "D38",
+   "item": "메뉴.메뉴",
+   "value": "품목",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "E38",
+   "item": "메뉴.설명",
+   "value": "품목 정보를 관리",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "F38",
+   "item": "메뉴.IF",
+   "value": "O",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "G38",
+   "item": "메뉴.비고",
+   "value": "ERP=>WMS",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "D39",
+   "item": "메뉴.메뉴",
+   "value": "전환품목관리",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "E39",
+   "item": "메뉴.설명",
+   "value": "전환품목을 관리하는 프로그램",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "B40",
+   "item": "메뉴.플랫폼",
+   "value": "PDA",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "C40",
+   "item": "메뉴.대분류",
+   "value": "입고",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "D40",
+   "item": "메뉴.메뉴",
+   "value": "입고",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "E40",
+   "item": "메뉴.설명",
+   "value": "입고처리 프로그램 (구매입고)",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "D41",
+   "item": "메뉴.메뉴",
+   "value": "제품입고",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "E41",
+   "item": "메뉴.설명",
+   "value": "제품을 제품 창고로 입고 처리하는 프로그램",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "C42",
+   "item": "메뉴.대분류",
+   "value": "출고",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "D42",
+   "item": "메뉴.메뉴",
+   "value": "피킹",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "E42",
+   "item": "메뉴.설명",
+   "value": "피킹 처리하는 프로그램",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "D43",
+   "item": "메뉴.메뉴",
+   "value": "출고(외주)",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "E43",
+   "item": "메뉴.설명",
+   "value": "출고 처리하는 프로그램(외주에서 사용)",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "D44",
+   "item": "메뉴.메뉴",
+   "value": "불출",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "E44",
+   "item": "메뉴.설명",
+   "value": "불출요청에 의한 자재불출 처리 프로그램",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "D45",
+   "item": "메뉴.메뉴",
+   "value": "불출(외주)",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "E45",
+   "item": "메뉴.설명",
+   "value": "불출요청없이 바로 자재불출 처리 프로그램(외주에서 사용)",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "C46",
+   "item": "메뉴.대분류",
+   "value": "재고",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "D46",
+   "item": "메뉴.메뉴",
+   "value": "재고조회",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "E46",
+   "item": "메뉴.설명",
+   "value": "바코드를 스캔하여 품목정보 및 위치 재고를 조회",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "D47",
+   "item": "메뉴.메뉴",
+   "value": "재고이동",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "E47",
+   "item": "메뉴.설명",
+   "value": "이동 요청건 없이 바로 재고이동 처리 하는 프로그램",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "D48",
+   "item": "메뉴.메뉴",
+   "value": "재고이동요청",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "E48",
+   "item": "메뉴.설명",
+   "value": "재고이동 요청건을 처리 하는 프로그램",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "D49",
+   "item": "메뉴.메뉴",
+   "value": "자재반납",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "E49",
+   "item": "메뉴.설명",
+   "value": "생산팀에서 자재반납 처리하는 프로그램",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "D50",
+   "item": "메뉴.메뉴",
+   "value": "파렛트 병합",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "E50",
+   "item": "메뉴.설명",
+   "value": "파렛트 병합 하는 프로그램",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "C51",
+   "item": "메뉴.대분류",
+   "value": "재고실사",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "D51",
+   "item": "메뉴.메뉴",
+   "value": "재고실사",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "E51",
+   "item": "메뉴.설명",
+   "value": "해당차수를 선택하여 재고실사를 등록하는 화면",
+   "whole": true
+  },
+  {
+   "file": "견적서.xlsx",
+   "sheet": "별첨3. 메뉴현황",
+   "cell": "E52",
+   "item": "개발항목",
+   "value": "총49항목,WEB(37),PDA(12)",
+   "whole": true
+  }
+ ]
+}

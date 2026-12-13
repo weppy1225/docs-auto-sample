@@ -1,0 +1,10 @@
+# 엑셀·워드가 파일을 열 때 만드는 임시 파일
+~$*
+*.tmp
+
+# 파이썬
+__pycache__/
+*.pyc
+
+# Claude Code 개인 설정
+.claude/settings.local.json
