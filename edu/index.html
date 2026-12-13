@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>문서 자동화 사용법</title>
+<style>
+  :root {
+    --bg: #f6f7f9; --card: #ffffff; --ink: #1d2433; --sub: #5b6475;
+    --line: #e2e5eb; --accent: #2f6fde; --accent-soft: #e8f0fd;
+    --ok: #1f8a4c; --ok-soft: #e6f5ec; --warn: #b5590f; --warn-soft: #fdf1e6;
+    --code: #f0f2f5;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font-family: "Malgun Gothic", "맑은 고딕", "Apple SD Gothic Neo", sans-serif;
+    font-size: 16px; line-height: 1.7;
+  }
+  header {
+    background: var(--ink); color: #fff; padding: 36px 24px 28px;
+  }
+  header .wrap { max-width: 980px; margin: 0 auto; }
+  header h1 { margin: 0 0 6px; font-size: 30px; }
+  header p { margin: 0; color: #c9d1e0; }
+  nav {
+    position: sticky; top: 0; z-index: 10; background: #fff;
+    border-bottom: 1px solid var(--line);
+  }
+  nav .wrap {
+    max-width: 980px; margin: 0 auto; padding: 0 16px;
+    display: flex; gap: 4px; overflow-x: auto;
+  }
+  nav a {
+    white-space: nowrap; padding: 12px 12px; color: var(--sub);
+    text-decoration: none; font-size: 15px; border-bottom: 3px solid transparent;
+  }
+  nav a:hover { color: var(--accent); border-bottom-color: var(--accent); }
+  main { max-width: 980px; margin: 0 auto; padding: 24px 16px 80px; }
+  section {
+    background: var(--card); border: 1px solid var(--line); border-radius: 12px;
+    padding: 24px 28px; margin: 20px 0; scroll-margin-top: 60px;
+  }
+  h2 { margin: 0 0 14px; font-size: 22px; display: flex; align-items: center; gap: 10px; }
+  h2 .num {
+    display: inline-flex; width: 30px; height: 30px; border-radius: 50%;
+    background: var(--accent); color: #fff; font-size: 15px;
+    align-items: center; justify-content: center; flex: none;
+  }
+  h3 { font-size: 18px; margin: 22px 0 8px; }
+  p { margin: 8px 0; }
+  table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 15px; }
+  th, td { border: 1px solid var(--line); padding: 8px 10px; text-align: left; vertical-align: top; }
+  th { background: #f3f5f8; font-weight: 600; }
+  code {
+    background: var(--code); padding: 1px 6px; border-radius: 4px;
+    font-family: Consolas, "D2Coding", monospace; font-size: 14px;
+  }
+  pre {
+    background: #1d2433; color: #e6ebf3; padding: 14px 16px; border-radius: 8px;
+    overflow-x: auto; font-family: Consolas, "D2Coding", monospace; font-size: 14px; line-height: 1.6;
+  }
+  pre code { background: none; padding: 0; color: inherit; }
+  .flow { display: flex; gap: 12px; flex-wrap: wrap; margin: 16px 0; align-items: stretch; }
+  .flow .step {
+    flex: 1 1 200px; background: var(--accent-soft); border-radius: 10px; padding: 14px 16px;
+    position: relative;
+  }
+  .flow .step b { display: block; color: var(--accent); margin-bottom: 4px; }
+  .flow .arrow { align-self: center; color: var(--sub); font-size: 22px; }
+  .note, .warn, .tip {
+    border-radius: 8px; padding: 12px 16px; margin: 12px 0; font-size: 15px;
+  }
+  .note { background: var(--accent-soft); border-left: 4px solid var(--accent); }
+  .tip { background: var(--ok-soft); border-left: 4px solid var(--ok); }
+  .warn { background: var(--warn-soft); border-left: 4px solid var(--warn); }
+  .chat { margin: 14px 0; display: flex; flex-direction: column; gap: 8px; }
+  .msg { max-width: 80%; padding: 10px 14px; border-radius: 12px; font-size: 15px; }
+  .msg.me { align-self: flex-end; background: var(--accent); color: #fff; border-bottom-right-radius: 3px; }
+  .msg.ai { align-self: flex-start; background: #eef0f4; border-bottom-left-radius: 3px; }
+  .msg .who { display: block; font-size: 12px; opacity: .75; margin-bottom: 2px; }
+  ol.steps { padding-left: 22px; }
+  ol.steps li { margin: 6px 0; }
+  details { border: 1px solid var(--line); border-radius: 8px; padding: 10px 14px; margin: 8px 0; }
+  details summary { cursor: pointer; font-weight: 600; }
+  details[open] summary { margin-bottom: 6px; }
+  .badge {
+    display: inline-block; font-size: 12px; padding: 1px 8px; border-radius: 10px;
+    background: var(--ok-soft); color: var(--ok); font-weight: 600; vertical-align: middle;
+  }
+  footer { text-align: center; color: var(--sub); font-size: 13px; padding: 20px; }
+  @media print {
+    nav { display: none; }
+    section { break-inside: avoid; }
+    header { background: #fff; color: var(--ink); border-bottom: 2px solid var(--ink); }
+    header p { color: var(--sub); }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <h1>문서 자동화 사용법</h1>
+    <p>견적서·계약서·착공계처럼 매번 같은 양식에 내용만 바꿔 쓰는 서류를 Claude Code로 만드는 방법</p>
+  </div>
+</header>
+
+<nav>
+  <div class="wrap">
+    <a href="#overview">한눈에 보기</a>
+    <a href="#prepare">준비</a>
+    <a href="#start">시작하기</a>
+    <a href="#newform">양식 등록</a>
+    <a href="#make">서류 만들기</a>
+    <a href="#review">검수 3단계</a>
+    <a href="#fix">수정·완료</a>
+    <a href="#folders">폴더</a>
+    <a href="#caution">주의할 점</a>
+    <a href="#faq">자주 묻는 질문</a>
+  </div>
+</nav>
+
+<main>
+
+<!-- 1 -->
+<section id="overview">
+  <h2><span class="num">1</span>한눈에 보기</h2>
+  <p>서류 종류마다 <b>처음 한 번</b> 양식을 틀로 등록해 두면, 그다음부터는
+     <b>"○○ 견적서 만들어줘"</b>라고 말하고 Claude가 묻는 값만 답하면 서류가 나옵니다.</p>
+
+  <div class="flow">
+    <div class="step"><b>① 파일 넣기</b><code>inbox/</code>에 넣거나 대화창에 끌어다 놓기</div>
+    <div class="arrow">→</div>
+    <div class="step"><b>② 양식 등록</b>처음 보는 서류만. <code>/new-form</code><br>→ <code>forms/</code></div>
+    <div class="arrow">→</div>
+    <div class="step"><b>③ 서류 만들기</b>필요할 때마다. <code>/make</code><br>→ <code>jobs/</code></div>
+  </div>
+
+  <table>
+    <tr><th>단계</th><th>하는 일</th><th>말하는 법</th><th>언제</th></tr>
+    <tr><td>양식 등록</td><td>서류 파일을 빈 틀로 만들어 보관</td><td><code>/new-form</code> 또는 "양식 등록해줘"</td><td>서류 종류마다 처음 한 번</td></tr>
+    <tr><td>서류 만들기</td><td>틀에 이번 건 내용을 채워 서류 완성</td><td><code>/make 영업_견적</code> 또는 "샘플상사 견적서 만들어줘"</td><td>서류가 필요할 때마다</td></tr>
+  </table>
+
+  <div class="note"><b>핵심 원칙 하나:</b> 모든 값은 건마다 하나 있는 <code>info.md</code>에만 모읍니다.
+  고칠 때도 결과 파일이 아니라 <code>info.md</code>를 고치고 다시 만듭니다. (말로 고쳐 달라고 하면 Claude가 알아서 합니다.)</div>
+</section>
+
+<!-- 2 -->
+<section id="prepare">
+  <h2><span class="num">2</span>준비</h2>
+  <table>
+    <tr><th>준비물</th><th>확인 방법</th><th>비고</th></tr>
+    <tr><td>Windows PC + Microsoft Excel</td><td>엑셀이 열리면 됨</td><td>엑셀 양식은 설치된 Excel을 잠깐 띄워 채웁니다</td></tr>
+    <tr><td>Python 3.10 이상</td><td><code>python --version</code></td><td></td></tr>
+    <tr><td>Git</td><td><code>git --version</code></td><td></td></tr>
+    <tr><td>Claude Code</td><td><code>claude --version</code></td><td>Claude 유료 요금제 또는 API 키 필요</td></tr>
+  </table>
+  <p>파이썬 패키지는 한 번만 설치합니다.</p>
+  <pre><code>pip install xlwings openpyxl python-docx</code></pre>
+  <p class="tip"><code>python-docx</code>는 워드 양식을 쓸 때만 필요합니다.</p>
+</section>
+
+<!-- 3 -->
+<section id="start">
+  <h2><span class="num">3</span>시작하기</h2>
+  <pre><code>cd docs-auto-sample
+claude</code></pre>
+  <p>Claude가 켜지면 화면에 <b>사용 순서와 지금 상태</b>(등록된 양식, 진행 중인 서류, inbox에 들어온 파일)가 먼저 나옵니다.
+     무엇을 해야 할지 모르겠으면 그 안내의 <b>[다음 할 일]</b>을 보면 됩니다.</p>
+
+  <h3>처음이라면: 샘플 견적서로 5분 연습</h3>
+  <p>이미 등록된 <code>영업_견적</code> 양식(WMS 구축 견적서)으로 연습할 수 있습니다.</p>
+  <pre><code>/make 영업_견적</code></pre>
+  <p>묻는 값에 아무 값이나 답해도 됩니다. 완성 예시는 <code>jobs/영업_견적/2026-001_샘플상사/final/</code>에 있습니다.</p>
+</section>
+
+<!-- 4 -->
+<section id="newform">
+  <h2><span class="num">4</span>양식 등록 <code>/new-form</code></h2>
+  <p>평소 쓰는 서류 파일 하나를 받아, 다음부터 계속 쓸 수 있는 <b>빈 틀</b>로 만들어 보관합니다.
+     엑셀(xlsx), 워드(docx), 한글(hwpx) 파일을 쓸 수 있습니다.</p>
+
+  <ol class="steps">
+    <li>서류 파일을 <code>inbox/</code>에 넣거나 대화창에 끌어다 놓습니다.</li>
+    <li><code>/new-form</code> 또는 "양식 등록해줘"라고 말합니다.</li>
+    <li>Claude가 파일을 읽고 <b>양식 이름</b>을 제안합니다. (예: <code>영업_견적</code>)</li>
+    <li>매번 바뀌는 칸(거래처, 날짜, 품목 등)을 찾아 보여 주면 맞는지 확인해 줍니다.</li>
+    <li>그 칸을 <code>{{자리표시}}</code>로 바꾼 틀이 <code>forms/</code>에 저장됩니다. 원본도 따로 보관됩니다.</li>
+  </ol>
+
+  <h3>틀에서 바뀌는 칸 (예)</h3>
+  <table>
+    <tr><th>칸</th><th>원본</th><th>틀</th></tr>
+    <tr><td>고객사</td><td>샘플상사</td><td><code>{{고객사}}</code></td></tr>
+    <tr><td>견적일</td><td>2025-12-26</td><td><code>{{견적일}}</code></td></tr>
+    <tr><td>품목 줄</td><td>여러 줄</td><td>견본 1줄: <code>{{라이선스.품명}}</code>, <code>{{라이선스.단가}}</code></td></tr>
+    <tr><td>우리 회사 주소</td><td>서울특별시 ○○구 …</td><td><code>{{본사주소}}</code> (회사정보에서 자동으로 채움)</td></tr>
+    <tr><td>합계</td><td>=SUM(...)</td><td>그대로 둠 (수식)</td></tr>
+  </table>
+
+  <h3>등록 후 폴더</h3>
+<pre><code>forms/
+└ 영업_견적/
+  ├ checklist.md          ← 이 양식의 내용 검토 목록
+  └ v1/
+    ├ original/견적서.xlsx  ← 받은 원본 그대로
+    ├ template/견적서.xlsx  ← 바뀌는 칸만 {{자리표시}}로 바꾼 틀
+    └ rules.md              ← 항목, 자동 계산, 점검 규칙, 결과 파일 이름</code></pre>
+
+  <div class="note">같은 서류의 서식이 바뀌면 다시 등록합니다. 이전 틀은 그대로 두고 <b>v2, v3</b>으로 쌓입니다.
+  등록된 버전 폴더는 고치지 않습니다.</div>
+</section>
+
+<!-- 5 -->
+<section id="make">
+  <h2><span class="num">5</span>서류 만들기 <code>/make</code></h2>
+  <p>등록된 틀에 이번 건 내용을 채워 실제 서류를 만듭니다.</p>
+
+  <h3>대화 예시</h3>
+  <div class="chat">
+    <div class="msg me"><span class="who">나</span>/make 영업_견적</div>
+    <div class="msg ai"><span class="who">Claude</span>이번 견적서의 고객명을 알려 주세요.</div>
+    <div class="msg me"><span class="who">나</span>테스트상사</div>
+    <div class="msg ai"><span class="who">Claude</span>문서번호는 2026-002로 할까요? (작업 폴더와 결과 파일 이름 앞에 붙습니다)</div>
+    <div class="msg me"><span class="who">나</span>응</div>
+    <div class="msg ai"><span class="who">Claude</span>견적일은 언제인가요?</div>
+    <div class="msg me"><span class="who">나</span>12월 15일, 수신자는 김부장, 유효기간 2주</div>
+    <div class="msg ai"><span class="who">Claude</span>받았습니다. 영업담당자는 누구로 적을까요?</div>
+    <div class="msg ai"><span class="who">Claude</span>… (남은 빈 값만 하나씩) … 초안을 만들었습니다. 점검 결과는 다음과 같습니다.</div>
+  </div>
+
+  <h3>진행 순서</h3>
+  <ol class="steps">
+    <li><b>고객명 → 문서번호</b>를 먼저 묻습니다. 회사 견적번호가 있으면 그 번호를, 없으면 자동 번호를 제안합니다.</li>
+    <li>비어 있는 필수 값만 <b>하나씩</b> 묻습니다. 여러 값을 한 번에 말해도 됩니다.</li>
+    <li>다음은 묻지 않고 자동으로 들어갑니다.
+      <ul>
+        <li>우리 회사 정보 (<code>forms/회사정보.md</code>: 회사명, 대표이사, 주소, 전화)</li>
+        <li>자동 계산 항목 (예: 개발자 총 투입일수)</li>
+        <li>양식에 기본값으로 둔 목록 (예: 표준 공수, 표준 메뉴)</li>
+      </ul>
+    </li>
+    <li>엑셀이 잠깐 떴다 사라지고 <code>review/</code>에 <b>초안</b>이 생깁니다.</li>
+    <li>Claude가 점검 결과를 표로 보여 줍니다.</li>
+  </ol>
+
+  <div class="tip">이미 정했으면 한 줄로 적어도 됩니다.<br>
+  <code>/make 영업_견적 2026-002</code> 또는 <code>/make 영업_견적 테스트상사, 견적일 12/15, 수신자 김부장 ...</code></div>
+
+  <h3>건 폴더</h3>
+<pre><code>jobs/
+└ 영업_견적/
+  └ 2026-002_테스트상사/
+    ├ info.md   ← 이 건의 값 (유일한 기준). 고칠 땐 여기만
+    ├ refs/     ← 참고자료 (계약서, 이전 견적서 등)
+    ├ review/   ← 초안 (검수 대기)
+    ├ final/    ← 완료본
+    └ log.md    ← 요청·수정 이력</code></pre>
+</section>
+
+<!-- 6 -->
+<section id="review">
+  <h2><span class="num">6</span>검수 3단계</h2>
+  <table>
+    <tr><th>단계</th><th>언제</th><th>누가</th><th>하는 일</th></tr>
+    <tr><td><b>① 만들 때 점검</b></td><td>초안 전</td><td>Claude · fill.py</td>
+        <td>빈 값은 물어서 채움. 회사정보가 비었거나 엑셀 파일이 열려 있으면 멈춤</td></tr>
+    <tr><td><b>② Claude 검수</b></td><td>초안이 나온 뒤</td><td>Claude · check.py</td>
+        <td>자동 점검(빈칸, 남은 자리표시, 수식 오류, 금액 맞음) + 내용 검토(같은 값이 여러 곳에서 같은지, 다른 고객 이름이 남았는지, 문구와 계산이 맞는지) + 양식별 검토 목록</td></tr>
+    <tr><td><b>③ 사용자 확인</b></td><td>완료 전 마지막</td><td>사람</td>
+        <td>파일을 직접 열어 모양(줄바꿈, 칸 넘침, 인쇄)과 내용이 이번 건에 맞는지 확인</td></tr>
+  </table>
+  <div class="warn">②에서 문제를 찾아도 Claude가 혼자 고치지 않습니다. 알려 주고 고칠지 묻습니다.<br>
+  ③은 사람이 꼭 직접 해야 합니다. <b>"완료"라고 말하기 전에는 완료본이 만들어지지 않습니다.</b></div>
+
+  <h3>양식별 검토 목록 (checklist.md)</h3>
+  <p>검수에서 새 종류의 문제를 찾으면 "검토 목록에 더할까요?"라고 묻습니다. 더하면 다음 건부터 자동으로 봅니다.
+     예: 영업_견적은 금액 흐름, 절삭 문구, 직무별 공수, 노임 기준 연도, 다른 고객 흔적 등 9개 항목을 봅니다.</p>
+</section>
+
+<!-- 7 -->
+<section id="fix">
+  <h2><span class="num">7</span>수정과 완료</h2>
+  <h3>고칠 때: 말로 알려 주기</h3>
+  <div class="chat">
+    <div class="msg me"><span class="who">나</span>할인금액 500만원 넣어줘</div>
+    <div class="msg ai"><span class="who">Claude</span>info.md에 반영하고 초안을 다시 만들었습니다. 바뀐 항목: 할인금액, 제안금액 …</div>
+    <div class="msg me"><span class="who">나</span>메뉴에서 저장탱크 빼줘</div>
+  </div>
+  <p>Claude는 결과 파일을 직접 고치지 않고 <code>info.md</code>를 고친 뒤 다시 만들고, 다시 검수합니다.</p>
+
+  <h3>끝낼 때: "완료"</h3>
+  <div class="chat">
+    <div class="msg me"><span class="who">나</span>완료</div>
+    <div class="msg ai"><span class="who">Claude</span>final/2026-002_테스트상사_견적서.xlsx 로 옮겼습니다. <span class="badge">완료</span></div>
+  </div>
+</section>
+
+<!-- 8 -->
+<section id="folders">
+  <h2><span class="num">8</span>폴더 한눈에</h2>
+  <table>
+    <tr><th>폴더 / 파일</th><th>뜻</th><th>누가 만드나</th></tr>
+    <tr><td><code>inbox/</code></td><td>받은 파일 넣는 곳 (새 양식, 건별 자료)</td><td>사람</td></tr>
+    <tr><td><code>forms/</code></td><td>서류 틀 (종류별, 버전별)</td><td>양식 등록</td></tr>
+    <tr><td><code>forms/회사정보.md</code></td><td>우리 회사 고정값. 바뀌면 여기만 고침</td><td>사람</td></tr>
+    <tr><td><code>forms/&lt;양식&gt;/checklist.md</code></td><td>그 양식의 내용 검토 목록</td><td>양식 등록, 이후 사람이 정해서 추가</td></tr>
+    <tr><td><code>jobs/</code></td><td>실제 서류 (건별)</td><td>서류 만들기</td></tr>
+    <tr><td><code>reference/</code></td><td>참고용 원본 자료 (읽기만)</td><td>사람</td></tr>
+    <tr><td><code>plan/</code></td><td>설계 문서, 결정 기록</td><td>-</td></tr>
+    <tr><td><code>edu/</code></td><td>이 사용법</td><td>-</td></tr>
+  </table>
+  <p>이름 규칙: 폴더 구조는 영어, 양식 종류·건·결과 파일은 한글과 밑줄(<code>_</code>). 띄어쓰기·특수문자는 쓰지 않습니다.</p>
+</section>
+
+<!-- 9 -->
+<section id="caution">
+  <h2><span class="num">9</span>주의할 점</h2>
+  <table>
+    <tr><th>주의</th><th>이유</th></tr>
+    <tr><td>서류 만들 때 같은 엑셀 파일을 열어 두지 않기</td><td>열려 있으면 저장하지 못하고 멈춥니다</td></tr>
+    <tr><td>결과 파일을 직접 고치지 않기</td><td>다시 만들면 사라집니다. 말로 고치면 Claude가 info.md를 고칩니다</td></tr>
+    <tr><td>모르는 값은 모른다고 답하기</td><td>Claude는 빈 값을 추측해서 채우지 않습니다</td></tr>
+    <tr><td>고객 자료가 든 저장소는 비공개로</td><td><code>jobs/</code>에 실제 고객 이름과 금액이 쌓입니다</td></tr>
+    <tr><td>공개할 엑셀은 문서 검사하기</td><td>엑셀은 저장할 때 작성자 이름을 넣습니다. <code>파일 &gt; 정보 &gt; 문제 확인 &gt; 문서 검사</code></td></tr>
+  </table>
+</section>
+
+<!-- 10 -->
+<section id="faq">
+  <h2><span class="num">10</span>자주 묻는 질문</h2>
+  <details>
+    <summary>우리 회사 서류로 바꾸려면?</summary>
+    <ol class="steps">
+      <li>"회사정보를 우리 회사로 바꿔줘" → <code>forms/회사정보.md</code>를 고칩니다.</li>
+      <li>평소 쓰는 서류 파일을 <code>inbox/</code>에 넣고 <code>/new-form</code>.</li>
+      <li><code>/make 양식이름</code>으로 서류를 만듭니다.</li>
+    </ol>
+    <p>샘플이 필요 없으면 <code>forms/영업_견적/</code>, <code>jobs/영업_견적/</code> 폴더를 지워도 됩니다.</p>
+  </details>
+  <details>
+    <summary>하던 서류를 이어서 하려면?</summary>
+    <p>같은 양식과 문서번호로 <code>/make</code>를 다시 하면 됩니다. info.md에 적힌 상태(작성중, 검수중)부터 이어서 진행합니다.</p>
+  </details>
+  <details>
+    <summary>이번 건 자료(계약서, 요청서 등)가 있으면?</summary>
+    <p><code>inbox/</code>에 넣거나 끌어다 놓으면, Claude가 확인을 받고 그 건의 <code>refs/</code>로 옮겨 값을 읽어 옵니다. 출처 칸에 파일 이름이 남습니다.</p>
+  </details>
+  <details>
+    <summary>양식 문구(계약 조항 등)도 바꿔 주나요?</summary>
+    <p>아니요. 양식 문구는 그대로 두고 자리표시만 채웁니다. 문구를 바꾸려면 양식을 새 버전으로 다시 등록합니다.</p>
+  </details>
+  <details>
+    <summary>엑셀이 떴다가 오류로 멈췄어요.</summary>
+    <p>같은 파일이 열려 있는지 먼저 확인해 닫아 주세요. Claude가 오류 메시지를 그대로 보여 주니, 그 내용을 보고 말로 알려 주면 됩니다.</p>
+  </details>
+</section>
+
+</main>
+
+<footer>문서 자동화 샘플 (docs-auto-sample) · 사용법</footer>
+
+</body>
+</html>
